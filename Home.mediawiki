@@ -1,0 +1,19 @@
+<table>
+|-|Hello=
+[[https://github.com/Sylphoid/factorio-blueprints/blob/main/images/MS1.png]]
+</table>
+Military science pack
+{|
+|-
+|hi
+|}
+{| class="wikitable mw-collapsible"
+! String
+! style="width:"50%;" | Image
+|-
+| asdf
+| style="width:"50%;" | [[https://github.com/Sylphoid/factorio-blueprints/blob/main/images/MS1.png | width=100]]
+|-
+|
+| style="width:50%;" | <img src="https://github.com/Sylphoid/factorio-blueprints/blob/main/images/MS1.png" width="48">
+|}
